@@ -1,0 +1,6 @@
+# The standard library for interacting with Kafka in Python
+kafka-python
+
+# The standard library for interacting with PostgreSQL in Python
+# We use the "-binary" version to avoid C++ compiler errors on Windows
+psycopg2-binary
